@@ -1,4 +1,4 @@
 select Distinct 
-    job_title_short
+   job_title_short
 from 
    job_postings_fact;   
